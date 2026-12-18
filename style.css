@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; font-family: system-ui, sans-serif; color: #f5f3f1; background: radial-gradient(circle at top, #29212a 0, #111014 48%, #09090b 100%); }
+.advice-card { width: min(100%, 560px); text-align: center; padding: 48px 30px; border: 1px solid rgba(255,255,255,.12); border-radius: 24px; background: rgba(255,255,255,.045); box-shadow: 0 24px 80px rgba(0,0,0,.38); }
+.eyebrow { color: #e5a1a1; font-size: .72rem; letter-spacing: .22em; font-weight: 700; }
+h1 { margin: 12px 0 28px; font-size: clamp(2rem, 8vw, 3rem); }
+.advice-text { min-height: 112px; display: grid; place-items: center; margin: 0 auto 30px; max-width: 430px; color: #e8e3e5; font-size: clamp(1.1rem, 4vw, 1.4rem); line-height: 1.65; }
+.advice-button { width: 76px; height: 76px; border: 0; border-radius: 50%; cursor: pointer; color: #171014; background: linear-gradient(135deg, #f4c1b8, #d8757d); font-size: 2.2rem; box-shadow: 0 8px 30px rgba(216,117,125,.28); transition: transform .2s ease, box-shadow .2s ease; }
+.advice-button:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 12px 36px rgba(216,117,125,.4); }
+.advice-button:active { transform: scale(.96); }
+.advice-button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+.hint, .counter { color: #aaa1a7; font-size: .85rem; }
+.hint { margin: 18px 0 8px; }
+.counter { margin: 0; }
